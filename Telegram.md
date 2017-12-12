@@ -1,3 +1,10 @@
+# Adding a BOT
+* Using telegram, use the [Botfather](https://core.telegram.org/bots) to create a new bot token. 
+* Using a rest client, call HAL via
+    POST - http://(url):8000 - for example http://localhost:8000
+    BODY {"Token":"<Your Bot token>"}
+You should get back a response code 200.
+
 # Proxy Support
 
 proxy support is managed via the standard OS environment variables
