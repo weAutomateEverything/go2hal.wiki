@@ -16,7 +16,7 @@ To add a chef endpoint, call the following rest service
 * Key - private key for the user (replace line breaks with \n)
 * URL - is the chef server URL used to connect too. Is using orgs you should include your org in the url
 
-#Adding Recipes
+## Adding Recipes
 
 HAL uses recipes to search for nodes. So, for example, you have a recipe called "website-recipe" that you use to to deploy your website to a node. Within HAL, you can add this recipe, with a user friendly name, for example "Public Website", so when your users interact with the bot, they simply have to select the user friendly name. 
 
