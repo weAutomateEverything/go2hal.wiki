@@ -1,5 +1,6 @@
 [Getting Started ](https://github.com/zamedic/go2hal/wiki/Getting-Started---Local-Machine)
 
-# HOW-TO
+# External Integrations
 
 [Telegram Integration](https://github.com/zamedic/go2hal/wiki/Telegram)
+[JIRA Integration](https://github.com/zamedic/go2hal/wiki/JIRA)
