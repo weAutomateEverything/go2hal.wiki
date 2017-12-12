@@ -2,7 +2,7 @@ HAL can integrate into JIRA to create JIRA tasks for alerts.
 
 Top configure HAL to use JIRA, execute the following rest action
 
-    POST HTTP://localhost:8000 - replace localhost with your domain/ip if its remote
+    POST HTTP://<address>:8000/config/jira
     BODY: 
     {
       "URL":"<JIRA URL>",
