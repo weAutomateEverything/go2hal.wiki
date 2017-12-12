@@ -28,3 +28,15 @@ To add a recipe, execute the following Rest request
       "FriendlyName": "<Friendly Name>",
       "RecipeName": "<Recipe Name>"
     }
+
+## Adding Environments
+You may wish to have your bot only interact with certain environments, for example you may want the bot to only be able to see your Non production environment. In this case, you would add Acceptance* and Union* to the environment config. 
+
+To add an environment, execute the following Rest request
+    
+    POST http://<address>:8000/config/rest/enviromnent
+    BODY
+    {
+      "EnvironmentName":"<Chef environment name>",
+      "FriendlyName": "<User friendly name>"
+    }
