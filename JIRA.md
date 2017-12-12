@@ -18,6 +18,11 @@ The url should point to your JIRA rest endpoint and include a username and passw
 ## Template
 Hal uses the build in Golang text templates <https://golang.org/pkg/text/template/>
 
+There are currently 3 fields exposed
+* Title
+* Description
+* User
+
 The template should produce a valid JSON object as accepted by JIRA to create a task, since its passed as part of the input JSON structure, it should also be excaped. For example.
 
     {
