@@ -10,7 +10,8 @@ Profit.
 
 To add a telegram bot, register it using the botfather user on telegram.
 Then do a 
-POST http://localhost:8000/ 
-BODY: { "Token":"<Your bot token here>"} 
+
+    POST http://localhost:8000/ 
+    BODY: { "Token":"<Your bot token here>"} 
 
 Hal will now use this bot for its interactions. 
