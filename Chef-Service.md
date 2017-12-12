@@ -13,5 +13,5 @@ To add a chef endpoint, call the following rest service
     }
 
 * Name - User ID on the chef server
-* Key - private key for the user
+* Key - private key for the user (replace line breaks with \n)
 * URL - is the chef server URL used to connect too. Is using orgs you should include your org in the url
