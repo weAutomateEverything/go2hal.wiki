@@ -5,6 +5,8 @@ The callout service allows you to invoke a callout to your support service. This
 
 Internally, callout will be invoked once a health check fails and passes a thresh hold. 
 
+If any of the above methods are not setup, they will be ignored. 
+
 You can also invoke callout by calling the following restful endpoint 
 
     POST http://<address>:8000/callout
