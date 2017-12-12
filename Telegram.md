@@ -1,6 +1,6 @@
 # Adding a BOT
- Using telegram, use the [Botfather](https://core.telegram.org/bots) to create a new bot token. 
- Using a rest client, call HAL via
+*  Using telegram, use the [Botfather](https://core.telegram.org/bots) to create a new bot token. 
+*  Using a rest client, call HAL via
 
     POST http://localhost:8000/bot
     BODY: { "Token":"<Your bot token here>"} 
