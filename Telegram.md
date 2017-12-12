@@ -2,8 +2,10 @@
 *  Using telegram, use the [Botfather](https://core.telegram.org/bots) to create a new bot token. 
 *  Using a rest client, call HAL via
 
-    POST http://localhost:8000/bot
-    BODY: { "Token":"<Your bot token here>"} 
+<b></b>
+
+    POST http://localhost:8000/bot - you can replace localhost with your domain name
+    BODY: { "Token":"<Your bot token here>"}`
 
 You should get back a response code 200.
 
