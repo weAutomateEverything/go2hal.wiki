@@ -34,7 +34,7 @@ You may wish to have your bot only interact with certain environments, for examp
 
 To add an environment, execute the following Rest request
     
-    POST http://<address>:8000/config/rest/enviromnent
+    POST http://<address>:8000/config/chef/environment
     BODY
     {
       "EnvironmentName":"<Chef environment name>",
