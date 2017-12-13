@@ -50,4 +50,10 @@ All HTTP traffic will then be routed via the proxy above. If you want to exclude
 * NO_PROXY=google.com,stackexchange.com 
 
 # Commands
+[SetHeartbeatGroup](https://github.com/zamedic/go2hal/wiki/Telegram#heartbeat)
+
+[SetGroup](https://github.com/zamedic/go2hal/wiki/Telegram#technical)
+
+[SetNonTechGroup](https://github.com/zamedic/go2hal/wiki/Telegram#non-technical)
+
 [RebuildChefNode](https://github.com/zamedic/go2hal/wiki/Chef-Service#rebuildchefnode)
