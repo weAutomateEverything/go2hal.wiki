@@ -8,3 +8,4 @@
 
 # Services
 [Callout Service](https://github.com/zamedic/go2hal/wiki/Callout-Service)
+[Chef Service](https://github.com/zamedic/go2hal/wiki/Chef-Service)
