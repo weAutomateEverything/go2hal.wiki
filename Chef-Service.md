@@ -40,3 +40,15 @@ To add an environment, execute the following Rest request
       "EnvironmentName":"<Chef environment name>",
       "FriendlyName": "<User friendly name>"
     }
+
+# Telegram Commands
+
+##/RebuildChefNode
+The rebuild chef node will only be available to users if the chef server has been configured as per [adding-chef](https://github.com/zamedic/go2hal/wiki/Chef-Service#adding-chef)
+
+When the user selects the command they will be presented with the following sequence
+1. A list of recipes, displayed by their friendly names, as per [adding recipes](https://github.com/zamedic/go2hal/wiki/Chef-Service#adding-recipes)
+1. A list of environments, displayed by their friend names as per [adding environments](https://github.com/zamedic/go2hal/wiki/Chef-Service#adding-environments)
+1. A list of nodes that match recipe and environment selected
+
+Once the user selects a node, the node will then be rebuilt. 
