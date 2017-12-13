@@ -43,7 +43,7 @@ To add an environment, execute the following Rest request
 
 # Telegram Commands
 
-##/RebuildChefNode
+## RebuildChefNode
 The rebuild chef node will only be available to users if the chef server has been configured as per [adding-chef](https://github.com/zamedic/go2hal/wiki/Chef-Service#adding-chef)
 
 When the user selects the command they will be presented with the following sequence
